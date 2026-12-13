@@ -20,6 +20,7 @@ Repository lưu trữ các bài tập thực hành HTML5 & CSS3 của học ph�
 | `ex06/` | Các món ngon Hà Nội | Bảng dữ liệu ngữ nghĩa (`<thead>`, `<tbody>`, `scope="col"`), zebra striping |
 | `ex07/` | Khuyến mãi dầu gội Double Rich | Dải tiêu đề kép, Grid 2 cột có vạch phân cách (`1fr 1px 1fr`), ảnh `float: right` |
 | `ex08/` | Cổng thông tin "Ai? Cái gì? Ở đâu?" | Bố cục CSS Grid Areas (`header`, `sidebar`, `main`), điều hướng neo `#id`, Flexbox bài viết |
+| `ex09/` | Hồ sơ cá nhân trực tuyến (CV Online) | Thẻ CV 2 cột (`280px 1fr`), Initials Avatar tròn (`border-radius: 50%`), thẻ kỹ năng viên thuốc (`999px`) |
 
 ---
 
@@ -57,10 +58,13 @@ cse122-2551260994/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/
-└── ex08/
+├── ex08/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
+└── ex09/
     ├── index.html
-    ├── css/style.css
-    └── images/
+    └── css/style.css
 ```
 
 ---
@@ -91,6 +95,9 @@ cd cse122-2551260994
 > - `ex04` – Đà Nẵng – Thành phố đáng sống
 > - `ex05` – Công ty Hoa tươi Nhân Ái
 > - `ex06` – Các món ngon Hà Nội
+> - `ex07` – Khuyến mãi dầu gội Double Rich
+> - `ex08` – Cổng thông tin "Ai? Cái gì? Ở đâu?"
+> - `ex09` – Hồ sơ cá nhân trực tuyến (CV Online)
 
 ---
 
