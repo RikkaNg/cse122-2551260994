@@ -1,5 +1,9 @@
 # CSE122 — Phát triển ứng dụng Web cơ bản
 
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnczd2gxaXllM3RpZXUxOW5ydWlpczdxeDk4OWhmZXhxbmdxNjF0NyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/g9PITEoKDM1Eh1GM36/giphy.gif" alt="CSE122 Banner" width="360" />
+</p>
+
 ## 1. Giới thiệu (Description)
 
 Repository lưu trữ các bài tập thực hành HTML5 & CSS3 của học phần **Phát triển ứng dụng Web cơ bản (CSE122)**. Mỗi bài tập tập trung vào một nhóm kỹ thuật cốt lõi như định dạng văn bản, bố cục `float` / Flexbox / CSS Grid, bảng dữ liệu ngữ nghĩa và thiết kế responsive.
