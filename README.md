@@ -19,6 +19,7 @@ Repository lưu trữ các bài tập thực hành HTML5 & CSS3 của học ph�
 | `ex05/` | Công ty Hoa tươi Nhân Ái | Bố cục 2 cột bằng CSS Grid, danh sách `<ul>` (`square` / `circle`) |
 | `ex06/` | Các món ngon Hà Nội | Bảng dữ liệu ngữ nghĩa (`<thead>`, `<tbody>`, `scope="col"`), zebra striping |
 | `ex07/` | Khuyến mãi dầu gội Double Rich | Dải tiêu đề kép, Grid 2 cột có vạch phân cách (`1fr 1px 1fr`), ảnh `float: right` |
+| `ex08/` | Cổng thông tin "Ai? Cái gì? Ở đâu?" | Bố cục CSS Grid Areas (`header`, `sidebar`, `main`), điều hướng neo `#id`, Flexbox bài viết |
 
 ---
 
@@ -52,7 +53,11 @@ cse122-2551260994/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/
-└── ex07/
+├── ex07/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/
+└── ex08/
     ├── index.html
     ├── css/style.css
     └── images/
