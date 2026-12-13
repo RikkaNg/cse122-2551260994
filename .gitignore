@@ -1,0 +1,18 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Logs & dependencies
+*.log
+node_modules/
+
+# Personal notes & local backup files (keep submission folders clean)
+chat-backup/
+*.zip
+*.csv
+ex*/notes.md
