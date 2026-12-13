@@ -91,4 +91,4 @@ cd cse122-2551260994
 - **Mã sinh viên:** `2551260994`
 - **Học phần:** CSE122 — Phát triển ứng dụng Web cơ bản
 - **GitHub:** [https://github.com/RikkaNg/cse122-2551260994](https://github.com/RikkaNg/cse122-2551260994)
-- **Email:** *(cập nhật email sinh viên của bạn tại đây)*
+- ** toi yeu helios: https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnczd2gxaXllM3RpZXUxOW5ydWlpczdxeDk4OWhmZXhxbmdxNjF0NyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/g9PITEoKDM1Eh1GM36/giphy.gif
