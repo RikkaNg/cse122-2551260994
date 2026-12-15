@@ -1,36 +1,50 @@
-body{
-    color:black;
-    margin:0;
+body {
+    color: black;
+    margin: 0;
     padding: 36px 16px;
     font-size: 15px;
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.the-form{
+.the-form {
     max-width: 660px;
     width: 100%;
-    margin:0 auto;
+    margin: 0 auto;
     border-radius: 12px;
     background-color: #ffff;
     overflow: hidden;
 }
-header{
+
+header {
     background-color: #0f766e;
-    color:#FFFF;
-    padding:20px 26px;
+    color: #FFFF;
+    padding: 20px 26px;
 }
 
-.dong-2-cot{
+.dong-2-cot {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap:16px;
-}
-.title-form{
-    font-family: bold;
-    font-size: 16px;
+    gap: 16px;
 }
 
-form{
+.title-form {
+    font-family: bold;
+    font-size: 16px;
+    padding: 16px 20px 10px;
+}
+
+form {
     border-radius: 5px;
     background-color: #FFFF;
+    padding: 24px 26px;
+    background-color: #FFFF;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
 }
