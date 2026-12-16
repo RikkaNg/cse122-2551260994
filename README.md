@@ -21,6 +21,7 @@ Repository lưu trữ các bài tập thực hành HTML5 & CSS3 của học ph�
 | `ex07/` | Khuyến mãi dầu gội Double Rich | Dải tiêu đề kép, Grid 2 cột có vạch phân cách (`1fr 1px 1fr`), ảnh `float: right` |
 | `ex08/` | Cổng thông tin "Ai? Cái gì? Ở đâu?" | Bố cục CSS Grid Areas (`header`, `sidebar`, `main`), điều hướng neo `#id`, Flexbox bài viết |
 | `ex09/` | Hồ sơ cá nhân trực tuyến (CV Online) | Thẻ CV 2 cột (`280px 1fr`), Initials Avatar tròn (`border-radius: 50%`), thẻ kỹ năng viên thuốc (`999px`) |
+| `ex10/` | Biểu mẫu liên hệ trực tuyến | Biểu mẫu `<form>`, `<label for>` + `<input id>`, `<select>`, `<textarea>`, checkbox, nút submit/reset, lưới 2 cột |
 
 ---
 
@@ -62,7 +63,10 @@ cse122-2551260994/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/
-└── ex09/
+├── ex09/
+│   ├── index.html
+│   └── css/style.css
+└── ex10/
     ├── index.html
     └── css/style.css
 ```
@@ -98,6 +102,7 @@ cd cse122-2551260994
 > - `ex07` – Khuyến mãi dầu gội Double Rich
 > - `ex08` – Cổng thông tin "Ai? Cái gì? Ở đâu?"
 > - `ex09` – Hồ sơ cá nhân trực tuyến (CV Online)
+> - `ex10` – Biểu mẫu liên hệ trực tuyến
 
 ---
 
