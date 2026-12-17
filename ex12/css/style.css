@@ -1,0 +1,8 @@
+form{
+    border-radius: 8px sloid ;
+    border-color: #1565c0;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
