@@ -19,9 +19,15 @@ function intolich(ngay,thang,nam){
     if(doingaytuong.getFullYear() !== nam || doingaytuong.getMonth() !== thang - 1 || doingaytuong.getDate() !== ngay){
         alert("Ngày không hợp lệ"); return;
     }
-
-
 }
+const thutrongtuan = new Intl.DateTimeFormat('vi-VN', { weekday: 'long' });
+
+
+document.getElementById("hienthingay").textContent = nam;
+document.getElementById("hienthithang").textContent = thang;
+document.getElementById("hienthinam").textContent = nam;
+document.getElementById("hienthithu").textContent = thutrongtuan;
+
 
 capnhaloichao();
 intolich(24, 12, 2026);
