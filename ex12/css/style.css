@@ -6,3 +6,16 @@ form{
     align-items: center;
     justify-content: center;
 }
+#year{
+    color: #C62828;
+    font-size: 14px;   
+}
+#month{
+    color:#1565c0;
+    font-size:18px;
+}
+#day{
+    color: #C62828;
+    font-size:52px;
+    font-weight:bold;
+}
