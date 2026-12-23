@@ -18,6 +18,7 @@ Repository lưu trữ các bài tập thực hành HTML5 & CSS3 của học ph�
 | `ex08/` | Cổng thông tin "Ai? Cái gì? Ở đâu?" | Bố cục CSS Grid Areas (`header`, `sidebar`, `main`), điều hướng neo `#id`, Flexbox bài viết |
 | `ex09/` | Hồ sơ cá nhân trực tuyến (CV Online) | Thẻ CV 2 cột (`280px 1fr`), Initials Avatar tròn (`border-radius: 50%`), thẻ kỹ năng viên thuốc (`999px`) |
 | `ex10/` | Biểu mẫu liên hệ trực tuyến | Biểu mẫu `<form>`, `<label for>` + `<input id>`, `<select>`, `<textarea>`, checkbox, nút submit/reset, lưới 2 cột |
+| `ex11/` | Thư viện ảnh Việt Nam | Thẻ ngữ nghĩa `<figure>` / `<figcaption>`, CSS Grid 3 cột responsive, `object-fit: cover`, hiệu ứng `hover` & `prefers-reduced-motion` |
 
 ---
 
@@ -62,9 +63,13 @@ cse122-2551260994/
 ├── ex09/
 │   ├── index.html
 │   └── css/style.css
-└── ex10/
+├── ex10/
+│   ├── index.html
+│   └── css/style.css
+└── ex11/
     ├── index.html
-    └── css/style.css
+    ├── css/style.css
+    └── images/
 ```
 
 ---
@@ -99,6 +104,7 @@ cd cse122-2551260994
 > - `ex08` – Cổng thông tin "Ai? Cái gì? Ở đâu?"
 > - `ex09` – Hồ sơ cá nhân trực tuyến (CV Online)
 > - `ex10` – Biểu mẫu liên hệ trực tuyến
+> - `ex11` – Thư viện ảnh Việt Nam
 
 ---
 
