@@ -1,7 +1,7 @@
 "use strict";
 
 const clockDisplay = document.getElementById("clock-display");
-const greetingBox = document.getElementById("greeting-box");
+const greetingBox = document.getElementById("greeting");
 
 const digitImages = [];
 const prevDigits = new Array(6).fill(-1);

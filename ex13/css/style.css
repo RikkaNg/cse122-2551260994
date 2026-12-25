@@ -79,3 +79,26 @@ body {
     text-align: center;
     padding: 10px 24px;
 }
+
+@media (max-width: 480px) {
+    .clock-display {
+        padding: 8px 10px;
+    }
+
+    .clock-display img {
+        height: 38px;
+    }
+
+    .greeting {
+        font-size: 18px;
+        padding: 8px 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #111827;
+        --color-border: #374151;
+        --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+}
