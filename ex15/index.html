@@ -1,18 +1,12 @@
 <!DOCTYPE html>
 <html lang="vi">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Ứng dụng máy tính bỏ túi (Calculator) với bàn phím lưới CSS Grid 4 cột và bộ tính toán biểu thức toán học an toàn bằng JavaScript.">
-    <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧮</text></svg>">
+    <meta name="description" content="Ứng dụng máy tính bỏ túi (Calculator) với bàn phím lưới CSS Grid 4 cột và bộ tính toán biểu thức toán học an toàn bằng JavaScript.">
     <title>Máy tính bỏ túi — Calculator</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
-
 <body>
     <main class="calculator" aria-label="Máy tính bỏ túi">
         <h1 class="sr-only">Máy tính bỏ túi</h1>
@@ -25,22 +19,18 @@
         <section class="keypad" id="keypad" aria-label="Bàn phím máy tính">
             <button type="button" class="btn btn-clear" data-action="clear" aria-label="Xóa tất cả">C</button>
             <button type="button" class="btn btn-op" data-action="paren" aria-label="Ngoặc đơn">( )</button>
-            <button type="button" class="btn btn-op" data-action="input" data-value="%"
-                aria-label="Phần trăm">%</button>
-            <button type="button" class="btn btn-op" data-action="input" data-value="÷"
-                aria-label="Chia">&divide;</button>
+            <button type="button" class="btn btn-op" data-action="input" data-value="%" aria-label="Phần trăm">%</button>
+            <button type="button" class="btn btn-op" data-action="input" data-value="÷" aria-label="Chia">&divide;</button>
 
             <button type="button" class="btn btn-num" data-action="input" data-value="7">7</button>
             <button type="button" class="btn btn-num" data-action="input" data-value="8">8</button>
             <button type="button" class="btn btn-num" data-action="input" data-value="9">9</button>
-            <button type="button" class="btn btn-op" data-action="input" data-value="×"
-                aria-label="Nhân">&times;</button>
+            <button type="button" class="btn btn-op" data-action="input" data-value="×" aria-label="Nhân">&times;</button>
 
             <button type="button" class="btn btn-num" data-action="input" data-value="4">4</button>
             <button type="button" class="btn btn-num" data-action="input" data-value="5">5</button>
             <button type="button" class="btn btn-num" data-action="input" data-value="6">6</button>
-            <button type="button" class="btn btn-op" data-action="input" data-value="−"
-                aria-label="Trừ">&minus;</button>
+            <button type="button" class="btn btn-op" data-action="input" data-value="−" aria-label="Trừ">&minus;</button>
 
             <button type="button" class="btn btn-num" data-action="input" data-value="1">1</button>
             <button type="button" class="btn btn-num" data-action="input" data-value="2">2</button>
@@ -48,11 +38,11 @@
             <button type="button" class="btn btn-op" data-action="input" data-value="+" aria-label="Cộng">+</button>
 
             <button type="button" class="btn btn-num btn-wide" data-action="input" data-value="0">0</button>
-            <button type="button" class="btn btn-num" data-action="input" data-value="."
-                aria-label="Dấu thập phân">.</button>
+            <button type="button" class="btn btn-num" data-action="input" data-value="." aria-label="Dấu thập phân">.</button>
             <button type="button" class="btn btn-equal" data-action="evaluate" aria-label="Bằng">=</button>
         </section>
     </main>
-</body>
 
+    <script src="js/script.js"></script>
+</body>
 </html>
