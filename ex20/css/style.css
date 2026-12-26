@@ -1,0 +1,243 @@
+:root {
+    --color-page-bg: #0B0F12;
+    --color-frame-bg: #1C2226;
+    --color-frame-border: rgba(255, 255, 255, 0.06);
+    --color-btn-bg: #232B30;
+    --color-btn-hover: #2E383F;
+    --color-btn-border: #374151;
+    --color-btn-text: #E5E7EB;
+    --color-active-bg: #0D6EFD;
+    --color-active-hover: #0B5ED7;
+    --color-gold-start: #FDE68A;
+    --color-gold-mid: #FACC15;
+    --color-gold-end: #B45309;
+    --color-glow: #FFD700;
+    --shadow-frame: 0 12px 32px rgba(0, 0, 0, 0.45);
+    --shadow-active: 0 0 14px rgba(13, 110, 253, 0.45);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 36px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-page-bg);
+    color: var(--color-btn-text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.svg-filters {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.page-wrapper {
+    width: 100%;
+    max-width: 760px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.photo-frame {
+    width: 440px;
+    max-width: 100%;
+    padding: 28px 32px;
+    background-color: var(--color-frame-bg);
+    border: 1px solid var(--color-frame-border);
+    border-radius: 12px;
+    box-shadow: var(--shadow-frame);
+    text-align: center;
+}
+
+.photo-stage {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.preview-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    transition: filter 0.35s ease, transform 0.35s ease;
+}
+
+.art-caption {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    background: linear-gradient(
+        90deg,
+        var(--color-gold-start) 0%,
+        var(--color-gold-mid) 45%,
+        var(--color-gold-end) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.effect-controls {
+    width: 100%;
+    max-width: 720px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.effect-btn {
+    padding: 9px 16px;
+    border: 1px solid var(--color-btn-border);
+    border-radius: 8px;
+    background-color: var(--color-btn-bg);
+    color: var(--color-btn-text);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+}
+
+.effect-btn:hover {
+    background-color: var(--color-btn-hover);
+    transform: translateY(-1px);
+}
+
+.effect-btn:focus-visible {
+    outline: 2px solid var(--color-active-bg);
+    outline-offset: 2px;
+}
+
+.effect-btn.is-active {
+    background-color: var(--color-active-bg);
+    border-color: var(--color-active-bg);
+    color: #FFFFFF;
+    box-shadow: var(--shadow-active);
+}
+
+.effect-btn.is-active:hover {
+    background-color: var(--color-active-hover);
+}
+
+/* 13 CSS3 Filter & Transform Effects */
+.effect-gray {
+    filter: grayscale(1);
+}
+
+.effect-xray {
+    filter: invert(1) grayscale(1);
+}
+
+.effect-invert {
+    filter: invert(1);
+}
+
+.effect-fliph {
+    transform: scaleX(-1);
+}
+
+.effect-flipv {
+    transform: scaleY(-1);
+}
+
+.effect-glow {
+    filter: drop-shadow(0 0 14px var(--color-glow));
+}
+
+.effect-shadow {
+    filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.75));
+}
+
+.effect-bold-shadow {
+    filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.9));
+}
+
+.effect-drop-shadow {
+    filter: drop-shadow(12px 12px 14px rgba(0, 0, 0, 0.85));
+}
+
+.effect-blur {
+    filter: blur(3px);
+}
+
+.effect-wave {
+    filter: url(#song);
+    transform: skewX(6deg);
+}
+
+.effect-mask {
+    filter: contrast(1.8) brightness(0.85);
+}
+
+.effect-alpha {
+    filter: opacity(0.4);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #070A0D;
+        --color-frame-bg: #1C2226;
+        --shadow-frame: 0 16px 36px rgba(0, 0, 0, 0.65);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .preview-image,
+    .effect-btn {
+        transition: none;
+    }
+
+    .effect-btn:hover {
+        transform: none;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .photo-frame {
+        padding: 22px 18px;
+    }
+
+    .art-caption {
+        font-size: 24px;
+    }
+
+    .effect-btn {
+        padding: 8px 13px;
+        font-size: 13.5px;
+    }
+}
