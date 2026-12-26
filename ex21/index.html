@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cổng thông tin Hệ thống bài tập Lập trình Web xây dựng bằng bố cục 4 vùng CSS Grid Areas thay thế frameset và đáp ứng di động.">
+    <title>Hệ thống bài tập Lập trình Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="portal-grid">
+        <header class="portal-banner">
+            <img
+                class="banner-logo"
+                src="images/LogoTT.gif"
+                alt="Logo Trung Tâm Tin học"
+                decoding="async"
+            >
+            <h1>Hệ thống bài tập Lập trình Web</h1>
+        </header>
+
+        <nav class="side-menu" aria-label="Danh mục bài tập chính">
+            <ul>
+                <li><a href="#bai-tap-html" class="is-active" aria-current="page">Ngôn ngữ HTML</a></li>
+                <li><a href="#danh-muc-chuoi">Ngôn ngữ JavaScript</a></li>
+                <li><a href="#danh-muc-chuoi">Các đối tượng trong JavaScript</a></li>
+                <li><a href="#noi-dung-mau">CSS và bố cục hiện đại</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content" id="bai-tap-html">
+            <h2>Bài tập HTML cơ bản</h2>
+
+            <nav class="yellow-box" id="danh-muc-chuoi" aria-label="Danh mục bài tập chuỗi">
+                <ul>
+                    <li><a href="#noi-dung-mau">Đảo chuỗi</a></li>
+                    <li><a href="#noi-dung-mau">Phân tích chuỗi</a></li>
+                    <li><a href="#noi-dung-mau">Tìm và thay thế</a></li>
+                </ul>
+            </nav>
+
+            <section class="content-box" id="noi-dung-mau" aria-label="Nội dung bài tập minh họa">
+                <p class="content-intro">Thiết kế trang web có nội dung như sau:</p>
+                <div class="sample-output">
+                    <p>Trung Tâm Tin học – ĐH KHTN</p>
+                    <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+                </div>
+            </section>
+        </main>
+
+        <aside class="ad-sidebar" aria-label="Banner quảng cáo">
+            <figure class="ad-banner">
+                <img
+                    src="images/Qcao01.gif"
+                    alt="Quảng cáo 1"
+                    decoding="async"
+                >
+            </figure>
+            <figure class="ad-banner">
+                <img
+                    src="images/Qcao02.gif"
+                    alt="Quảng cáo 2"
+                    decoding="async"
+                >
+            </figure>
+        </aside>
+    </div>
+</body>
+</html>
