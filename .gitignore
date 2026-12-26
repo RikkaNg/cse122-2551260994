@@ -21,6 +21,9 @@ node_modules/
 
 # Personal notes & local backup files (keep submission folders clean)
 chat-backup/
+GEMINI.md
+checklist_errors.md
+*.exe
 *.zip
 *.csv
 ex*/notes.md
