@@ -1,0 +1,243 @@
+:root {
+    --color-primary: #C62828;
+    --color-primary-dark: #8E0000;
+    --color-page-bg: #FFFFFF;
+    --color-surface: #FFFFFF;
+    --color-text: #1F2937;
+    --color-border: #E5E7EB;
+    --color-yellow-box: #FFE082;
+    --color-yellow-text: #1F2937;
+    --color-menu-divider: rgba(255, 255, 255, 0.22);
+    --color-menu-hover: rgba(255, 255, 255, 0.14);
+    --color-banner-overlay: rgba(198, 40, 40, 0.72);
+    --shadow-banner-text: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.portal-grid {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 200px 1fr 160px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+}
+
+.portal-banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    background-color: var(--color-primary);
+    background-image:
+        linear-gradient(var(--color-banner-overlay), var(--color-banner-overlay)),
+        url("../images/Nen_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+}
+
+.banner-logo {
+    display: block;
+    max-height: 48px;
+    width: auto;
+    flex-shrink: 0;
+}
+
+.portal-banner h1 {
+    font-size: 22px;
+    font-weight: 700;
+    text-shadow: var(--shadow-banner-text);
+}
+
+.side-menu {
+    grid-area: menu;
+    background: linear-gradient(180deg, var(--color-primary), var(--color-primary-dark));
+    color: #FFFFFF;
+}
+
+.side-menu ul {
+    list-style: none;
+}
+
+.side-menu a {
+    display: block;
+    padding: 13px 16px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    border-bottom: 1px solid var(--color-menu-divider);
+    transition: background-color 0.2s ease;
+}
+
+.side-menu a:hover,
+.side-menu a.is-active {
+    background-color: var(--color-menu-hover);
+}
+
+.side-menu a:focus-visible,
+.yellow-box a:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: -2px;
+}
+
+.yellow-box a:focus-visible {
+    outline-color: var(--color-primary-dark);
+    outline-offset: 2px;
+}
+
+.main-content {
+    grid-area: main;
+    padding: 24px 28px;
+    background-color: var(--color-surface);
+}
+
+.main-content h2 {
+    color: var(--color-primary);
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.yellow-box {
+    padding: 12px 18px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    background-color: var(--color-yellow-box);
+    color: var(--color-yellow-text);
+}
+
+.yellow-box ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 26px;
+    padding-left: 18px;
+    list-style-type: disc;
+}
+
+.yellow-box a {
+    color: inherit;
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 500;
+    transition: color 0.15s ease;
+}
+
+.yellow-box a:hover {
+    color: var(--color-primary-dark);
+    text-decoration: underline;
+}
+
+.content-box {
+    min-height: 160px;
+    padding: 22px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-surface);
+}
+
+.content-intro {
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+.sample-output {
+    text-align: center;
+    font-size: 15.5px;
+    line-height: 1.65;
+}
+
+.ad-sidebar {
+    grid-area: qc;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px 14px;
+    background-color: var(--color-surface);
+}
+
+.ad-banner {
+    margin: 0;
+}
+
+.ad-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid var(--color-border);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #111827;
+        --color-surface: #1F2937;
+        --color-text: #F9FAFB;
+        --color-border: #374151;
+        --color-yellow-box: #FCD34D;
+        --color-yellow-text: #111827;
+    }
+
+    .main-content h2 {
+        color: #F87171;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .side-menu a,
+    .yellow-box a {
+        transition: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .portal-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .portal-banner {
+        padding: 14px 16px;
+    }
+
+    .portal-banner h1 {
+        font-size: 19px;
+    }
+
+    .main-content {
+        padding: 20px 16px;
+    }
+
+    .ad-sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 16px 24px;
+    }
+
+    .ad-banner {
+        flex: 1 1 140px;
+        max-width: 240px;
+    }
+}
