@@ -1,18 +1,12 @@
 <!DOCTYPE html>
 <html lang="vi">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Ứng dụng Danh sách việc cần làm (To-do List) bằng HTML5, CSS3 và JavaScript thuần với bộ đếm việc chưa hoàn thành tự động.">
-    <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✅</text></svg>">
+    <meta name="description" content="Ứng dụng Danh sách việc cần làm (To-do List) bằng HTML5, CSS3 và JavaScript thuần với bộ đếm việc chưa hoàn thành tự động.">
     <title>Danh sách việc cần làm — To-do List</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
-
 <body>
     <main class="page-wrapper">
         <article class="todo-app">
@@ -23,8 +17,15 @@
 
             <form class="todo-form" id="todo-form">
                 <label for="todo-input" class="sr-only">Nhập công việc mới</label>
-                <input type="text" id="todo-input" name="task" placeholder="Hoàn thành bài tập Lập trình Web"
-                    autocomplete="off" required aria-required="true">
+                <input
+                    type="text"
+                    id="todo-input"
+                    name="task"
+                    placeholder="Hoàn thành bài tập Lập trình Web"
+                    autocomplete="off"
+                    required
+                    aria-required="true"
+                >
                 <button type="submit" class="btn-add">Thêm</button>
             </form>
 
@@ -35,6 +36,7 @@
             </footer>
         </article>
     </main>
-</body>
 
+    <script src="js/script.js"></script>
+</body>
 </html>
