@@ -1,14 +1,22 @@
 # OS generated files
-.DS_Store
 Thumbs.db
+ehthumbs.db
+Desktop.ini
 desktop.ini
+.DS_Store
+._*
 
-# Editor / IDE
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
 
-# Logs & dependencies
+# Logs, temporary files & dependencies
 *.log
+*.tmp
+*.temp
 node_modules/
 
 # Personal notes & local backup files (keep submission folders clean)
