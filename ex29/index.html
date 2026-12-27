@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bảng kết quả học tập sinh viên sử dụng Bootstrap 6 Table Responsive, Badges chủ đề theme-* và thanh phân trang Pagination.">
+    <title>Bảng kết quả học tập — Tables, Badges &amp; Pagination (Bootstrap 6)</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-1 py-7">
+    <main class="container">
+        <section class="card results-card shadow-sm mx-auto" aria-labelledby="results-title">
+            <div class="card-body p-7">
+                <header class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-5">
+                    <h4 id="results-title" class="fw-bold mb-0">Bảng kết quả học tập</h4>
+                    <span class="badge badge-lg theme-primary">Học kỳ 2 - 2026</span>
+                </header>
+
+                <div class="table-responsive" id="results-table">
+                    <table class="table table-striped table-hover align-middle">
+                        <thead data-bs-theme="dark">
+                            <tr>
+                                <th scope="col">#</th>
+                                <th scope="col">Mã SV</th>
+                                <th scope="col">Họ và tên</th>
+                                <th scope="col">Lớp</th>
+                                <th scope="col">Điểm TB</th>
+                                <th scope="col">Trạng thái</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>2251172001</td>
+                                <td>Nguyễn Văn An</td>
+                                <td>64KTPM1</td>
+                                <td>8.6</td>
+                                <td><span class="badge theme-success">Đạt</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">2</th>
+                                <td>2251172002</td>
+                                <td>Trần Thị Bình</td>
+                                <td>64KTPM1</td>
+                                <td>7.9</td>
+                                <td><span class="badge theme-success">Đạt</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">3</th>
+                                <td>2251172003</td>
+                                <td>Lê Hoàng Cường</td>
+                                <td>64KTPM2</td>
+                                <td>6.5</td>
+                                <td><span class="badge theme-success">Đạt</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">4</th>
+                                <td>2251172004</td>
+                                <td>Phạm Minh Dũng</td>
+                                <td>64KTPM2</td>
+                                <td>4.2</td>
+                                <td><span class="badge theme-warning">Thi lại</span></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">5</th>
+                                <td>2251172005</td>
+                                <td>Hoàng Thu Hà</td>
+                                <td>64CNTT1</td>
+                                <td>9.1</td>
+                                <td><span class="badge theme-success">Đạt</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <nav class="mt-5" aria-label="Phân trang bảng kết quả học tập">
+                    <ul class="pagination justify-content-center mb-0" id="results-pagination">
+                        <li class="page-item disabled" data-nav="prev">
+                            <a class="page-link" href="#results-table" tabindex="-1" aria-disabled="true">Trước</a>
+                        </li>
+                        <li class="page-item active" data-page="1">
+                            <a class="page-link" href="#results-table" aria-current="page">1</a>
+                        </li>
+                        <li class="page-item" data-page="2">
+                            <a class="page-link" href="#results-table">2</a>
+                        </li>
+                        <li class="page-item" data-page="3">
+                            <a class="page-link" href="#results-table">3</a>
+                        </li>
+                        <li class="page-item" data-nav="next">
+                            <a class="page-link" href="#results-table">Sau</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <p class="visually-hidden" id="page-status" aria-live="polite">Đang xem trang 1 / 3</p>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
