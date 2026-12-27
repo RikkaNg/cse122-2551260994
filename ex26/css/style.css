@@ -1,0 +1,71 @@
+:root {
+    --club-card-max-width: 720px;
+    --focus-ring-color: #198754;
+    --dark-page-bg: #0F172A;
+    --dark-surface: #1E293B;
+    --dark-input-bg: #0F172A;
+    --dark-border: #334155;
+    --dark-text: #F8FAFC;
+    --dark-placeholder: #94A3B8;
+}
+
+.club-card {
+    max-width: var(--club-card-max-width);
+}
+
+button:focus-visible,
+.form-control:focus-visible,
+.radio:focus-visible,
+.check:focus-visible {
+    outline: 2px solid var(--focus-ring-color);
+    outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        background-color: var(--dark-page-bg);
+        color: var(--dark-text);
+    }
+
+    .club-card {
+        background-color: var(--dark-surface);
+        border-color: var(--dark-border);
+        color: var(--dark-text);
+    }
+
+    .club-card .form-control {
+        background-color: var(--dark-input-bg);
+        border-color: var(--dark-border);
+        color: var(--dark-text);
+    }
+
+    .club-card .form-control::placeholder {
+        color: var(--dark-placeholder);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms;
+        animation-duration: 0.01ms;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .club-card .card-body {
+        padding: 1.25rem;
+    }
+
+    .form-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 0.5rem;
+    }
+
+    .form-actions .me-3 {
+        margin-inline-end: 0;
+    }
+}
