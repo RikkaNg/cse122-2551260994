@@ -1,0 +1,70 @@
+:root {
+    --sidebar-width: 230px;
+    --progress-height: 6px;
+    --focus-ring-color: #0D6EFD;
+    --dark-page-bg: #0F172A;
+    --dark-surface: #1E293B;
+    --dark-border: #334155;
+    --dark-text: #F8FAFC;
+    --dark-muted: #CBD5E1;
+}
+
+.sidebar {
+    width: var(--sidebar-width);
+    flex-shrink: 0;
+}
+
+.sidebar .nav-link {
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.sidebar .nav-link:not(.active):hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    opacity: 1;
+}
+
+.progress {
+    --bs-progress-height: var(--progress-height);
+    height: var(--progress-height);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--focus-ring-color);
+    outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        background-color: var(--dark-page-bg);
+        color: var(--dark-text);
+    }
+
+    main .card,
+    main .card-header.bg-white,
+    main .list-group-item {
+        background-color: var(--dark-surface);
+        border-color: var(--dark-border);
+        color: var(--dark-text);
+    }
+
+    main .fg-3 {
+        color: var(--dark-muted);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sidebar .nav-link {
+        transition: none;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}
