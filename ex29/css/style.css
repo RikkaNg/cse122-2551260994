@@ -1,0 +1,50 @@
+:root {
+    --results-card-max-width: 960px;
+    --focus-ring-color: #0D6EFD;
+    --dark-page-bg: #0F172A;
+    --dark-surface: #1E293B;
+    --dark-border: #334155;
+    --dark-text: #F8FAFC;
+}
+
+.results-card {
+    max-width: var(--results-card-max-width);
+}
+
+.table th,
+.table td {
+    white-space: nowrap;
+}
+
+.page-link:focus-visible {
+    outline: 2px solid var(--focus-ring-color);
+    outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        background-color: var(--dark-page-bg);
+        color: var(--dark-text);
+    }
+
+    .results-card {
+        background-color: var(--dark-surface);
+        border-color: var(--dark-border);
+        color: var(--dark-text);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms;
+        animation-duration: 0.01ms;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .results-card .card-body {
+        padding: 1.25rem;
+    }
+}
