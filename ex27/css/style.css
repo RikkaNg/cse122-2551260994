@@ -1,0 +1,63 @@
+:root {
+    --card-img-height: 175px;
+    --focus-ring-color: #DC3545;
+    --dark-page-bg: #0F172A;
+    --dark-surface: #1E293B;
+    --dark-border: #334155;
+    --dark-text: #F8FAFC;
+    --dark-muted: #CBD5E1;
+}
+
+.card-img-top {
+    height: var(--card-img-height);
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+button:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--focus-ring-color);
+    outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body.bg-1 {
+        background-color: var(--dark-page-bg);
+        color: var(--dark-text);
+    }
+
+    .card,
+    .accordion-item,
+    .dialog {
+        background-color: var(--dark-surface);
+        border-color: var(--dark-border);
+        color: var(--dark-text);
+    }
+
+    .fg-3 {
+        color: var(--dark-muted);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
+
+@media (max-width: 575.98px) {
+    :root {
+        --card-img-height: 200px;
+    }
+}
